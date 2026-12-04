@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+
+benchmark-results/
+__pycache__/
+.venv/
