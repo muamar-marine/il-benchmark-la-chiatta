@@ -16,6 +16,10 @@ It runs `npm run build` on both projects several times, then records:
 - Node.js and npm
 - Local checkouts of both projects, each with dependencies installed (`npm install` or `npm ci`) and a working `npm run build`
 
+## Notes
+
+Before you start this benchmark, please duplicate the current folder and rename it with prefix `-vite`. In `-vite` folder, checkout the branch to `chore-build-size-and-time-optimization` and do `yarn install --frozen-lock`
+
 ## Setup
 
 1. Copy the example env file:
@@ -87,3 +91,4 @@ benchmark-results/
 ```
 
 Each log holds the full stdout/stderr of one `npm run build`. The CSV files are overwritten on every run, so copy them elsewhere if you want to keep previous results.
+
